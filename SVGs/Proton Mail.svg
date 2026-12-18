@@ -1,0 +1,20 @@
+<svg role='img' viewBox='0 0 106 86' fill='none' width='128' height='128' xmlns='http://www.w3.org/2000/svg'>
+	<title>Proton Mail</title>
+	<path fill-rule='evenodd' clip-rule='evenodd' d='M83.4613 16.1551V86h11.578C101.094 86 106 81.026 106 74.9015V2.471c0-2.0926-2.404-3.232-3.997-1.8954z' fill='url(#pm-g0)'/>
+	<path fill-rule='evenodd' clip-rule='evenodd' d='M67.3128 29.7407 46.1604 48.6618c-3.6066 3.2211-8.9895 3.2978-12.6827.1862L0 20.6691V2.482C0 .3894 2.4044-.761 3.9965.5756L45.998 35.8761c4.0615 3.4183 9.9534 3.4183 14.0149 0z' fill='url(#pm-g1)'/>
+	<path d='m83.4613 16.1661-16.1485 13.5746.0108-.0001-21.1632 18.9212c-3.6066 3.2211-8.9895 3.2978-12.6827.1862L0 20.6691V74.9015C0 81.0259 4.9063 86 10.9607 86h72.5006z' fill='url(#pm-g2)'/>
+	<defs>
+		<linearGradient id='pm-g0' x1='265.975' y1='141.754' x2='244.3' y2='-73.4041' gradientUnits='userSpaceOnUse'>
+			<stop offset='.271' stop-color='#E3D9FF'/>
+			<stop offset='1' stop-color='#7341FF'/>
+		</linearGradient>
+		<linearGradient id='pm-g1' x1='62.6346' y1='86.7984' x2='18.553' y2='-87.2799' gradientUnits='userSpaceOnUse'>
+			<stop stop-color='#E3D9FF'/>
+			<stop offset='1' stop-color='#7341FF'/>
+		</linearGradient>
+		<radialGradient id='pm-g2' cx='0' cy='0' r='1' gradientUnits='userSpaceOnUse' gradientTransform='matrix(123.614 0 0 125.045 105.538 10.5272)'>
+			<stop offset='.5561' stop-color='#6D4AFF'/>
+			<stop offset='.9944' stop-color='#AA8EFF'/>
+		</radialGradient>
+	</defs>
+</svg>
